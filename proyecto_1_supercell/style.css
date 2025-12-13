@@ -1,0 +1,185 @@
+body {
+  margin: 100;
+  padding: 100;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+
+body {
+      background-image: url(https://supercell.com/_next/static/media/frontpage_hero.8bc64969.webp); 
+      background-size: cover;        
+      background-position: center;   
+      background-repeat: no-repeat;  
+      background-attachment: fixed; 
+    }
+
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #000;
+      padding: 15px 0;
+      z-index: 1000;
+    }
+    
+    .topbar nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 40px;
+      display: flex;
+      justify-content: space-between; 
+      align-items: center;
+      box-sizing: border-box;
+    }
+    
+    .navbar a {
+      color: rgb(101, 101, 101);
+      text-decoration: none;
+      padding: 10px 15px;
+      font-weight: bold;
+    }
+    
+    .logo {
+      height: 40px;
+      margin-right: 500px;
+      padding-left: 0px;
+  }
+    
+
+  .main-content {
+      margin: 120px auto;
+      max-width: 400px;
+      text-align: center;
+      background-color: white;
+      padding: 40px;
+    }
+
+    .main-content h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .main-content p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+
+    .main-content button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 14px 32px;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: background-color 0.3s;
+    }
+
+    .main-content button:hover {
+  background-color: #0056b3;
+}
+
+
+.news-section {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 100px auto;
+  padding: 20px;
+}
+
+.news-block {
+  flex: 1;
+  text-align: center;
+  background-color: white;
+  padding: 20px;
+  border-radius: 0px;
+}
+
+.news-block img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 0px;
+  margin-bottom: 20px;
+}
+
+.news-block h5 {
+  margin: 0 0 10px;
+  color: rgb(238, 88, 138);
+  font-size: 16px;
+}
+
+.news-block p {
+  margin: 0;
+  font-size: 1.1em;
+}
+
+.button-container {
+  text-align: center;
+  margin: 100px 0;
+}
+
+.button-container button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  font-size: 1em;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.button-container button:hover {
+  background-color: #0056b3;
+}
+
+.dark-section {
+  background-color: #000; 
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.section-block {
+  background-color: #111; 
+  color: white;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+.section-block img {
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.section-text h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.section-text p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+.section-text button {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 12px 24px;
+  font-size: 1em;
+  cursor: pointer;
+  border-radius: 6px;
+}
